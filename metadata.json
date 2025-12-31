@@ -1,0 +1,5 @@
+{
+  "name": "MockInvestmentSim",
+  "description": "A high-fidelity mock investment simulator with real-time simulated trading, portfolio management, and gamified rewards.",
+  "requestFramePermissions": []
+}

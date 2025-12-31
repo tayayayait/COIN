@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MockInvestmentSim</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              background: '#F5F7FA',
+              surface1: '#FFFFFF',
+              surface2: '#F1F5F9',
+              outline: '#D7DFE8',
+              textPrimary: '#0F172A',
+              textSecondary: '#64748B',
+              primary: '#1F6FEB',
+              primaryHover: '#1C5DCE',
+              success: '#16A34A',
+              danger: '#DC2626',
+              warning: '#F59E0B',
+              info: '#14B8A6',
+            },
+            fontFamily: {
+              sans: ['"IBM Plex Sans"', 'system-ui', 'sans-serif'],
+              display: ['"Space Grotesk"', '"IBM Plex Sans"', 'sans-serif'],
+              mono: ['"IBM Plex Mono"', 'ui-monospace', 'monospace'],
+            },
+            animation: {
+              'price-up': 'highlightGreen 450ms ease-out',
+              'price-down': 'highlightRed 450ms ease-out',
+            },
+            keyframes: {
+              highlightGreen: {
+                '0%': { backgroundColor: 'rgba(22, 163, 74, 0.2)' },
+                '100%': { backgroundColor: 'transparent' },
+              },
+              highlightRed: {
+                '0%': { backgroundColor: 'rgba(220, 38, 38, 0.2)' },
+                '100%': { backgroundColor: 'transparent' },
+              },
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.11.0",
+    "recharts": "https://esm.sh/recharts@^3.6.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+body {
+  background-color: #f5f7fa;
+  color: #0f172a;
+  font-family: 'IBM Plex Sans', sans-serif;
+  word-break: keep-all;
+  background-image:
+    radial-gradient(1200px 600px at 10% -10%, rgba(31, 111, 235, 0.12), transparent 60%),
+    radial-gradient(900px 500px at 90% 10%, rgba(20, 184, 166, 0.12), transparent 55%),
+    radial-gradient(800px 400px at 50% 120%, rgba(245, 158, 11, 0.12), transparent 60%);
+  background-attachment: fixed;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: rgba(31, 111, 235, 0.2);
+}
+
+/* Custom scrollbar for webkit */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(15, 23, 42, 0.2);
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(31, 111, 235, 0.35);
+}

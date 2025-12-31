@@ -1,0 +1,39 @@
+{
+  "name": "mockinvestmentsim",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:engine": "vitest run server/engine/engine.test.ts",
+    "server:ws": "tsx server/index.ts",
+    "server:api": "tsx server/http.ts",
+    "loadtest:ws": "node tools/ws_load_test.mjs"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "express": "^4.21.2",
+    "ioredis": "^5.6.2",
+    "jsonwebtoken": "^9.0.2",
+    "lightweight-charts": "^4.2.0",
+    "react-dom": "^19.2.3",
+    "react": "^19.2.3",
+    "lucide-react": "^0.562.0",
+    "react-router-dom": "^7.11.0",
+    "recharts": "^3.6.0",
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/jsonwebtoken": "^9.0.7",
+    "@types/node": "^22.14.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "tsx": "^4.19.2",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0",
+    "vitest": "^1.6.1"
+  }
+}
